@@ -1,0 +1,186 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|c:\\users\\eandr\\source\\repos\\barlounge1900mvc\\barlounge1900mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|solutionrelative:barlounge1900mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\barlounge1900mvc\\controllers\\pedidoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|solutionrelative:barlounge1900mvc\\controllers\\pedidoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\barlounge1900mvc\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|solutionrelative:barlounge1900mvc\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\barlounge1900mvc\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|solutionrelative:barlounge1900mvc\\views\\login\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\barlounge1900mvc\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|solutionrelative:barlounge1900mvc\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\barlounge1900mvc\\controllers\\empleadoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|solutionrelative:barlounge1900mvc\\controllers\\empleadoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\barlounge1900mvc\\controllers\\inventarioitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|solutionrelative:barlounge1900mvc\\controllers\\inventarioitemscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\barlounge1900mvc\\controllers\\mesascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|solutionrelative:barlounge1900mvc\\controllers\\mesascontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\barlounge1900mvc\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|solutionrelative:barlounge1900mvc\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\barlounge1900mvc\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5FD174BE-6292-4941-9E15-8F567CB6AF13}|BarLounge1900MVC\\BarLounge1900MVC.csproj|solutionrelative:barlounge1900mvc\\models\\class.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "BarLounge1900MVC\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "BarLounge1900MVC\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAACIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T16:22:34.022Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "BarLounge1900MVC\\App_Start\\RouteConfig.cs",
+              "ToolTip": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "BarLounge1900MVC\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T16:21:51.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Views\\Login\\Index.cshtml",
+              "RelativeDocumentMoniker": "BarLounge1900MVC\\Views\\Login\\Index.cshtml",
+              "ToolTip": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Views\\Login\\Index.cshtml",
+              "RelativeToolTip": "BarLounge1900MVC\\Views\\Login\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-05-31T16:21:20.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "BarLounge1900MVC\\Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "BarLounge1900MVC\\Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T16:18:26.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EmpleadoesController.cs",
+              "DocumentMoniker": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Controllers\\EmpleadoesController.cs",
+              "RelativeDocumentMoniker": "BarLounge1900MVC\\Controllers\\EmpleadoesController.cs",
+              "ToolTip": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Controllers\\EmpleadoesController.cs",
+              "RelativeToolTip": "BarLounge1900MVC\\Controllers\\EmpleadoesController.cs",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T16:17:21.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InventarioItemsController.cs",
+              "DocumentMoniker": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Controllers\\InventarioItemsController.cs",
+              "RelativeDocumentMoniker": "BarLounge1900MVC\\Controllers\\InventarioItemsController.cs",
+              "ToolTip": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Controllers\\InventarioItemsController.cs",
+              "RelativeToolTip": "BarLounge1900MVC\\Controllers\\InventarioItemsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T16:17:03.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PedidoesController.cs",
+              "DocumentMoniker": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Controllers\\PedidoesController.cs",
+              "RelativeDocumentMoniker": "BarLounge1900MVC\\Controllers\\PedidoesController.cs",
+              "ToolTip": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Controllers\\PedidoesController.cs",
+              "RelativeToolTip": "BarLounge1900MVC\\Controllers\\PedidoesController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T16:16:32.318Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MesasController.cs",
+              "DocumentMoniker": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Controllers\\MesasController.cs",
+              "RelativeDocumentMoniker": "BarLounge1900MVC\\Controllers\\MesasController.cs",
+              "ToolTip": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Controllers\\MesasController.cs",
+              "RelativeToolTip": "BarLounge1900MVC\\Controllers\\MesasController.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAkwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T16:15:57.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Web.config",
+              "DocumentMoniker": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Web.config",
+              "RelativeDocumentMoniker": "BarLounge1900MVC\\Web.config",
+              "ToolTip": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Web.config",
+              "RelativeToolTip": "BarLounge1900MVC\\Web.config",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAEUAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-05-31T16:13:17.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Class.cs",
+              "DocumentMoniker": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Models\\Class.cs",
+              "RelativeDocumentMoniker": "BarLounge1900MVC\\Models\\Class.cs",
+              "ToolTip": "C:\\Users\\eandr\\source\\repos\\BarLounge1900MVC\\BarLounge1900MVC\\Models\\Class.cs",
+              "RelativeToolTip": "BarLounge1900MVC\\Models\\Class.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-31T16:11:54.877Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

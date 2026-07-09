@@ -1,0 +1,24 @@
+﻿@{
+    ViewBag.Title = "Iniciar Sesión";
+    Layout = null; // Sin menú de navegación superior
+}
+
+<div style="text-align:center; margin-top: 50px;">
+    <h2>Bienvenido a BarLounge 1900</h2>
+
+    @if (ViewBag.Error != null)
+    {
+        <p style="color:red;">@ViewBag.Error</p>
+    }
+
+    <form method="post" action="@Url.Action("Index", "Login")">
+        <div>
+            <input type="text" name="username" placeholder="Usuario" required style="margin-bottom:10px; padding:5px;" />
+        </div>
+        <div>
+            <input type="password" name="password" placeholder="Contraseña" required style="margin-bottom:10px; padding:5px;" />
+        </div>
+        <button type="submit" style="padding: 10px 20px; background-color: darkslateblue; color: white;">Iniciar sesión</button>
+    </form>
+</div>
+
